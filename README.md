@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo! 👋
 
-<!--
-**indikurnia/indikurnia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya **indikurnia**, seorang mahasiswa yang sedang belajar pemrograman, khususnya bahasa **Python**.  
+Saat ini saya masih dalam tahap pembelajaran dan belum memiliki proyek yang dipublikasikan.  
+Saya tertarik untuk mengembangkan keterampilan coding saya dan berharap bisa berkontribusi pada proyek open source di masa mendatang.
 
-Here are some ideas to get you started:
+## Tentang Saya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Mahasiswa
+- 💻 Sedang belajar Python
+- 🚀 Tertarik untuk mulai membangun dan berkontribusi pada proyek open source
+
+Terima kasih sudah mengunjungi profil saya! 😊
